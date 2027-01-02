@@ -1,6 +1,16 @@
 {
   "owner": "MishaKav",
   "repo": "pytest-coverage-comment",
-  "version": "",
-  "url": "https://github.com/MishaKav/pytest-coverage-comment"
+  "version": "v1.13.4",
+  "commit_sha": "0490ce1ad52dd20c4dff4c67ae2bcfa6ffbc9266",
+  "url": "https://github.com/MishaKav/pytest-coverage-comment",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/MishaKav/pytest-coverage-comment/v1.13.4/sha256-3121ac3d11ac54b59399e4f8ea29a61e00e55c2ebec45f0dbbdede0b747d926b.tar.gz",
+    "sha256": "3121ac3d11ac54b59399e4f8ea29a61e00e55c2ebec45f0dbbdede0b747d926b",
+    "size_bytes": 364247
+  }
 }
